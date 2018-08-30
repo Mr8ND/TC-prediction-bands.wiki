@@ -1,6 +1,5 @@
 - [ ] 1. Alignment of titles @ben
    * I'm not actually sure we should center titles (yes center faceting elements, but for TC figures, it seems like it might be helpful to have the titles left aligned...  Could move some of the info in those figures to the "figure's caption")
-- [ ] 2. Alignment of table captions (@robin I don't see what you mean...) (@Ben e.g. Tables 1/2 have left-aligned captions, and tables 3/4 have centered captions.)
 - [ ] 4. Auto -> AR and Non-Auto -> Non-AR in figures and tables
     * Yes we should standardize but I'm actually leaning way from abbreviations in both tables and figures. [link1](https://www.aje.com/en/arc/abbreviations-figures-saving-space-frustrating-readers/), [link2](http://www.apsstylemanual.org/oldmanual/parts/text/figures.htm#abbreviations).
 - [ ] 5. Make prediction band types consistent (figure 4, 9, 10, 11, 12) 
@@ -24,3 +23,4 @@ Figure specific comments:
 - [ ] Figure 15: increase size of figure in the y dimension.
 
 **Tables**
+- [ ] 1. Alignment of table captions (@robin I don't see what you mean...) (@Ben e.g. Tables 1/2 have left-aligned captions, and tables 3/4 have centered captions.)
