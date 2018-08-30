@@ -3,8 +3,8 @@
 - [ ] 2. Alignment of table captions (@robin I don't see what you mean...) 
 - [ ] 4. Auto -> AR and Non-Auto -> Non-AR in figures and tables
     * Yes we should standardize but I'm actually leaning way from abbreviations in both tables and figures. [link1](https://www.aje.com/en/arc/abbreviations-figures-saving-space-frustrating-readers/), [link2](http://www.apsstylemanual.org/oldmanual/parts/text/figures.htm#abbreviations).
-- [ ] 5. Make prediction band types consistent (figure 4, 9, 10, 11, 12, 
-- [ ] 6. Make lysis types consistent
+- [ ] 5. Make prediction band types consistent (figure 4, 9, 10, 11, 12) 
+- [ ] 6. Make lysis types consistent (figure 4, 9, 10, 11, 13, 14, 15, 16, 17, S1) 
 - [ ] 7. Text size (titles, facet labels, axis titles, axis text, legend titles, legend text)
     * @Robin - I'm going to let you figure out this problem.
 - [ ] 8. Make sure all graphs have axis titles (@Robin be more specific...)
