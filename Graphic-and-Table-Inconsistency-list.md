@@ -23,4 +23,4 @@ Figure specific comments:
 
 **Tables**
 - [ ] 1. Alignment of table captions
-    * e.g. Tables 1/2 have left-aligned captions, and tables 3/4 have centered captions.
+    * e.g. Tables 1/2 have left-aligned captions, and tables 3/4 have centered captions. Every caption should probably be left-aligned (to match the figures).
