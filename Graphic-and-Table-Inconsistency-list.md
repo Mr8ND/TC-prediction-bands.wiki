@@ -1,4 +1,4 @@
-- [ ] 1. Alignment of titles @ben
+- [ ] 1. Alignment of titles @Ben
    * I'm not actually sure we should center titles (yes center faceting elements, but for TC figures, it seems like it might be helpful to have the titles left aligned...  Could move some of the info in those figures to the "figure's caption")
 - [ ] 2. Auto -> AR and Non-Auto -> Non-AR in figures and tables
     * Yes we should standardize but I'm actually leaning way from abbreviations in both tables and figures. [link1](https://www.aje.com/en/arc/abbreviations-figures-saving-space-frustrating-readers/), [link2](http://www.apsstylemanual.org/oldmanual/parts/text/figures.htm#abbreviations).
@@ -10,7 +10,7 @@
     * I do see this in the Maps (some have lat and long labels, some don't) - should be corrected
 - [ ] 7. Inconsistent legend placing (right side vs below)
     * I'm not sure why this is problematic but it does exist
-- [ ] 8. @ben PB coloring (figures 16,17) should match the colors for each PB from figures 9,10,11
+- [ ] 8. @Ben PB coloring (figures 16,17) should match the colors for each PB from figures 9,10,11
 
 
 
