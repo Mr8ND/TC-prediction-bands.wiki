@@ -10,8 +10,7 @@
     * I do see this in the Maps (some have lat and long labels, some don't) - should be corrected
 - [ ] 7. Inconsistent legend placing (right side vs below)
     * I'm not sure why this is problematic but it does exist
-- [ ] 8. @ben, should the prediction band coloring (figures 16,17) match the colors for each method from figures 9,10,11?
-    * Yes - PB coloring should be the same throughout
+- [ ] 8. @ben PB coloring (figures 16,17) should match the colors for each PB from figures 9,10,11
 
 
 
