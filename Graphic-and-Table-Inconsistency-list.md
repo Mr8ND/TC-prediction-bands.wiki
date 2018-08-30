@@ -1,4 +1,4 @@
-- [ ] 1. Alignment of titles @Ben
+- [ ] 1. Alignment of title: Centered (move TC curve info to "ggplot caption")
 - [ ] 2. Auto -> AR and Non-Auto -> Non-AR in figures and tables @Robin (then give to @Ben)
 - [ ] 3. Make prediction band types consistent (figure 4, 9, 10, 11, 12) @Ben
 - [ ] 4. Make lysis types consistent (figure 4, 9, 10, 11, 13, 14, 15, 16, 17, S1) @Ben
