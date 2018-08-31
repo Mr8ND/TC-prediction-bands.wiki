@@ -17,7 +17,7 @@
 Figure specific comments:
 - [x] Figure 2: increase range of y values to potentially make the figure look less squished? (still preserve "ball"-like shape in graphic 2. *Comment: a slight improvement: do we need more?*
 - [x] Figure 11: needs a title
-- [ ] Figure 5 and 6: Maybe make title better too.
+- [x] Figure 5 and 6: Maybe make title better too.
 - [ ] Figure 7 and 8: Change title (make clear testing lag value in AR model) and change caption to express color more clearly (as it is not just p-value)
 - [x] Figure 15: increase size of figure in the y dimension.
 - [x] Figure 9 and 10: needs titles
