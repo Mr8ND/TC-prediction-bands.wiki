@@ -5,7 +5,7 @@
 - [ ] 5. Text size (titles, facet labels, axis titles, axis text, legend titles, legend text) @Robin
     * Make sure base theme is the same
 - [ ] 6. Make sure all graphs have axis titles @Ben: Maps. @Robin figure 4
-- [ ] 8. PB coloring (figures 16, 17) should match the colors for each PB from figures 9, 10, 11 **Now** @Robin
+- [ ] 8. PB coloring (figures 16, 17) should match the colors for each PB from figures 9, 10, 11 **@Robin Now**
 - [ ] 9. Change tables to AR & Lysis with caption explaining what that means each time. @Ben
 
 
