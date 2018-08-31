@@ -24,4 +24,3 @@ Figure specific comments:
 
 Tables specific comments
 - [ ] 1. Alignment of table captions @Robin (after Ben changes caption)
-- [ ] 2. Use AR in place of Auto/Autoregressive in Tables. Explain AR abbreviation in table captions.
