@@ -22,6 +22,3 @@ Figure specific comments:
 - [x] Figure 7 and 8: Change title (make clear testing lag value in AR model) and change caption to express color more clearly (as it is not just p-value)
 - [x] Figure 15: increase size of figure in the y dimension.
 - [x] Figure 9 and 10: needs titles
-
-Tables specific comments
-- [ ] 1. Alignment of table captions @Robin (after Ben changes caption)
