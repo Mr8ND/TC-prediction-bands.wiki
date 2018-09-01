@@ -1,5 +1,6 @@
 - [x] 1. Alignment of title: Centered (move TC curve info to "ggplot caption")
-- [ ] 2. Use "Autoregressive" in place of Auto/AR in figure titles / axis titles / facet titles @Robin (then give to @Ben)
+- [X] 2. Use "Autoregressive" in place of Auto/AR in figure titles / axis titles / facet titles @Robin (then give to @Ben)
+    * **Naming convention**: using "Non-Autoregressive" as well
 - [x] 3. Make prediction band types consistent (figure 4, 9, 10, 11, 12) @Ben
     * **Naming convention**: Delta Ball, Convex Hull, Kernel Density Estimate, Spherical
 - [x] 4. Make lysis types consistent (figure 4, 9, 10, 11, 13, 14, 15, 16, 17, S1) @Ben
