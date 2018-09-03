@@ -5,6 +5,7 @@ An example of testing can be found at `TCpredictionbands/tests/testthat/test-exa
 ### Where do I write the tests?
 
 In order to add tests for specific functions in the R package, tests need to be added in `TCpredictionbands/tests/testthat/` in one of the existing file or in a new file.
+
 **NOTE**: The file needs to be starting with `test-`, otherwise it would not be picked up automatically during the test phase.
 
 ### How do I write the tests?
