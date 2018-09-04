@@ -9,7 +9,7 @@
     * Make sure base theme is the same
 - [ ] 6. Make sure all graphs have axis titles 
     - [x] @Ben: Maps. 
-    - [ ] @Robin figure 4
+    - [x] @Robin figure 4
 - [x] 8. PB coloring (figures 16, 17) should match the colors for each PB from figures 9, 10, 11 
     - [ ] **@Robin Now:** Update colors if possible
 - [x] 9. Change tables to AR & Lysis with caption explaining what that means each time. @Ben
