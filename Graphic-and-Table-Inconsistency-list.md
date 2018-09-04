@@ -5,7 +5,7 @@
     * **Naming convention**: Delta Ball, Convex Hull, Kernel Density Estimate, Spherical
 - [x] 4. Make lysis types consistent (figure 4, 9, 10, 11, 13, 14, 15, 16, 17, S1) @Ben
     * **Naming convention**: Logistic-based Lysis, and Kernel-based Lysis (note S1 keeps "Logistic" and "Kernel" as "Lysis Model"
-- [ ] 5. Text size (titles, facet labels, axis titles, axis text, legend titles, legend text) @Robin
+- [x] 5. Text size (titles, facet labels, axis titles, axis text, legend titles, legend text) @Robin
     * Make sure base theme is the same
 - [x] 6. Make sure all graphs have axis titles 
     - [x] @Ben: Maps. 
