@@ -19,10 +19,39 @@ If you want to run *all* the tests in the test, set your working directory in th
 
 ## Functions which need testing
 
-Please include a tick mark close to the one you have already written tests for so that this list can stay updated.
+Please include a tick mark close to the one you have already written tests for so that this list can stay updated. **Assignments are temporary**
 
-* ggplot_visual_function.R
+* ggplot_visual_function.R  **BEN**
     1. data_plot_paths_basic
+    2. contour_list_to_df
 
+* bubble_functions.R **NIC**
+    1. rearrange_dflist_bubble
+    2. check_points_in_bubbleCI (? very involved)
 
+* convex_hull.R **NIC**
+    1. points_in_spatial_polygon (has example, so it should be decently easy to use that as test)
 
+* delta_ball.R **BEN**
+    1. get_delta (does there exist an easy case?)
+    2. get_box_points (checking dim of the output)
+    3. remove_duplicates_func (easy case again?)
+
+* kde_functions.R **NIC**
+    1. flatten_tc_list
+    2. extract_countour (look at example)
+    3. kde_contour_area (look at example)
+    4. points_in_contour (look at example)
+
+* path_functions.R **NIC**
+    1. swap2DfCols (very easy)
+
+* read_data_source.R **ROBIN**
+    1. convert_lat (easy example only)
+    2. convert_long (easy example only, same as above)
+    3. pull_data (maybe just a check of the names of the columns or dim, something like that)
+
+* regression_functions.R **ROBIN**
+    1. shift (very easy)
+    2. get_east_west (very easy)
+    3. round_curve (very easy)
