@@ -16,3 +16,13 @@ Once you have created your test file in `TCpredictionbands/tests/testthat/`, rem
 ### How do I run the package tests?
 
 If you want to run *all* the tests in the test, set your working directory in the main package folder - in this case `TCpredictionbands/` - then run the `devtools` command `devtools::test()`.
+
+## Functions which need testing
+
+Please include a tick mark close to the one you have already written tests for so that this list can stay updated.
+
+* ggplot_visual_function.R
+    1. data_plot_paths_basic
+
+
+
