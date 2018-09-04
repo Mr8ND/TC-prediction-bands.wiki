@@ -25,7 +25,7 @@ Please include a tick mark close to the one you have already written tests for s
     1. data_plot_paths_basic
     2. contour_list_to_df
 
-* bubble_functions.R **NIC**
+* bubble_functions.R **BEN**
     1. rearrange_dflist_bubble
     2. check_points_in_bubbleCI (? very involved)
 
