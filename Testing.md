@@ -30,7 +30,7 @@ Please include a tick mark close to the one you have already written tests for s
     2. check_points_in_bubbleCI (? very involved)
 
 * convex_hull.R **NIC**
-    1. points_in_spatial_polygon (has example, so it should be decently easy to use that as test)
+    1. points_in_spatial_polygon (has example, so it should be decently easy to use that as test) **DONE**
 
 * delta_ball.R **BEN**
     1. get_delta (does there exist an easy case?)
