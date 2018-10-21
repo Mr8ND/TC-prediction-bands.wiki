@@ -25,9 +25,9 @@ Please include a tick mark close to the one you have already written tests for s
     1. data_plot_paths_basic
     2. contour_list_to_df
 
-* bubble_functions.R **BEN**
+* bubble_functions.R **BEN** [**DONE**]
     1. rearrange_dflist_bubble
-    2. check_points_in_bubbleCI (? very involved)
+    2. check_points_in_bubbleCI
 
 * convex_hull.R **NIC** [**DONE**]
     1. points_in_spatial_polygon (has example, so it should be decently easy to use that as test) 
