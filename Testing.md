@@ -43,7 +43,7 @@ Please include a tick mark close to the one you have already written tests for s
     3. kde_contour_area (look at example)
     4. points_in_contour (look at example)
 
-* path_functions.R **NIC**
+* path_functions.R **NIC** [**DONE**]
     1. swap2DfCols (very easy)
 
 * read_data_source.R **ROBIN**
