@@ -21,7 +21,7 @@ If you want to run *all* the tests in the test, set your working directory in th
 
 Please include a tick mark close to the one you have already written tests for so that this list can stay updated. **Assignments are temporary**
 
-* ggplot_visual_function.R  **BEN**
+* ggplot_visual_function.R  **NIC** [**DONE**]
     1. data_plot_paths_basic
     2. contour_list_to_df
 
