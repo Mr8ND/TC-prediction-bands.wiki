@@ -29,15 +29,15 @@ Please include a tick mark close to the one you have already written tests for s
     1. rearrange_dflist_bubble
     2. check_points_in_bubbleCI (? very involved)
 
-* convex_hull.R **NIC**
-    1. points_in_spatial_polygon (has example, so it should be decently easy to use that as test) **DONE**
+* convex_hull.R **NIC** [**DONE**]
+    1. points_in_spatial_polygon (has example, so it should be decently easy to use that as test) 
 
 * delta_ball.R **BEN**
     1. get_delta (does there exist an easy case?)
     2. get_box_points (checking dim of the output)
     3. remove_duplicates_func (easy case again?)
 
-* kde_functions.R **NIC**
+* kde_functions.R **NIC** [**DONE**]
     1. flatten_tc_list
     2. extract_countour (look at example)
     3. kde_contour_area (look at example)
