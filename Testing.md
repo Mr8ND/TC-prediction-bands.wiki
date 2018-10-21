@@ -46,11 +46,11 @@ Please include a tick mark close to the one you have already written tests for s
 * path_functions.R **NIC** [**DONE**]
     1. swap2DfCols (very easy)
 
-* read_data_source.R **ROBIN** [**DONE**]
+* read_data_source.R **NIC** [**DONE**]
     1. convert_lat (easy example only)
     2. convert_long (easy example only, same as above)
 
-* regression_functions.R **ROBIN**
+* regression_functions.R **NIC** [**DONE**]
     1. shift (very easy)
     2. get_east_west (very easy)
     3. round_curve (very easy)
