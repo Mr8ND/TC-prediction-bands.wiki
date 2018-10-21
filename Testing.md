@@ -32,7 +32,7 @@ Please include a tick mark close to the one you have already written tests for s
 * convex_hull.R **NIC** [**DONE**]
     1. points_in_spatial_polygon (has example, so it should be decently easy to use that as test) 
 
-* delta_ball.R **BEN**
+* delta_ball.R **BEN** [**DONE**]
     1. get_delta (does there exist an easy case?)
     2. get_box_points (checking dim of the output)
     3. remove_duplicates_func (easy case again?)
@@ -49,7 +49,6 @@ Please include a tick mark close to the one you have already written tests for s
 * read_data_source.R **ROBIN**
     1. convert_lat (easy example only)
     2. convert_long (easy example only, same as above)
-    3. pull_data (maybe just a check of the names of the columns or dim, something like that)
 
 * regression_functions.R **ROBIN**
     1. shift (very easy)
